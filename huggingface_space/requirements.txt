@@ -1,0 +1,7 @@
+gradio
+spaces
+torch
+transformers==5.20.0
+sentence-transformers[image]==6.1.0
+accelerate
+pillow
