@@ -15,6 +15,7 @@
 - [Technologies](#7-technologies-et-configuration) · [Installation](#8-installation-et-lancement) · [Modèles](#9-modèles-de-génération-configurés)
 - [Utilisation](#10-exemples-dutilisation) · [Résultats](#11-résultats-expérimentaux) · [Reproductibilité](#12-reproductibilité-des-expériences)
 - [Sécurité](#13-sécurité-et-limites) · [Perspectives](#14-perspectives) · [Références](#15-références-techniques)
+- [![Live Demo](https://img.shields.io/badge/Streamlit-Live_Demo-FF4B4B?logo=streamlit&logoColor=white)](https://tunisian-accounting-rag.streamlit.app/)
 
 ## 1. Présentation
 
@@ -35,6 +36,18 @@ Le projet constitue une brique expérimentale du futur système Nixam. Son péri
 - Sélectionner un fournisseur et un modèle de génération parmi les configurations disponibles.
 
 L'historique affiché ne constitue pas une mémoire conversationnelle persistante et n'est pas automatiquement injecté dans le contexte du LLM.
+
+## Live Demo
+
+L'application est accessible publiquement via Streamlit
+Community Cloud, sans installation locale.
+
+- Application : https://tunisian-accounting-rag.streamlit.app/
+- Code source : https://github.com/mohamedkhalilkhelifi20/tunisian-accounting-rag
+- Service d'inférence : https://huggingface.co/spaces/mohamed-khalil12/projet-comptaIA
+
+Le fonctionnement dépend de la disponibilité et des quotas
+des services externes.
 
 ## 3. Architecture
 
